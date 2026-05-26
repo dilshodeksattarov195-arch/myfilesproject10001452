@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoiceserify",
+        "uuid": 12355068,
+        "checksum": "njuysl"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
